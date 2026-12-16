@@ -54,7 +54,7 @@ jobs:
           :app:lintDirectDebug
 
   ios:
-    runs-on: macos-15
+    runs-on: xcode-27
     defaults:
       run:
         working-directory: ios
