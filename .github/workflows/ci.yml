@@ -23,7 +23,7 @@ concurrency:
 
 jobs:
   android-and-data:
-    runs-on: ubuntu-latest
+    runs-on: "t5host-1a6a2e05c18beb24a06c-parked"
     steps:
       - uses: actions/checkout@v7
         with:
@@ -54,7 +54,7 @@ jobs:
           :app:lintDirectDebug
 
   ios:
-    runs-on: macos-15
+    runs-on: "t5host-1a6a2e05c18beb24a06c-0"
     defaults:
       run:
         working-directory: ios
